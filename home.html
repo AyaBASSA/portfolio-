@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+
+<body>
+
+
+
+  <header>
+    <h1>Aya — Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+
+
+
+
+
+
+  <main>
+    <div class="container">
+
+
+
+      
+      <section id="about">
+        <h2>About Me</h2>
+        <div class="about-card">
+          <img src="pic2.png" alt="Aya profile picture" class="profile-pic" width="120" height="120">
+          <p>My name is Aya, and I am a computing Smart Devices graduate with a strong interest in web development and design.</p>
+          <p>I enjoy learning new programming languages, working on creative projects, and I aim to expand my knowledge in programming to achieve professional excellence.</p>
+          <p>Connect with me on <a href="https://www.linkedin.com/in/aya-khawaldeh-172256253" target="_blank" rel="noopener">LinkedIn</a>.</p>
+        </div>
+      </section>
+
+
+
+
+
+ <!--     <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <h3>Project One</h3>
+            <p>Food allergy.</p>
+            <a href="#">View</a>
+          </article>
+
+
+
+
+
+
+
+
+
+
+
+
+          <article class="card">
+            <h3>Project Two</h3>
+            <p>A New Perspective on Food Nutritional Analysis for Health Improvement</p>
+            <a href="#">View</a>
+          </article>
+
+
+
+
+
+
+
+
+
+
+          <article class="card">
+            <h3>Project Three</h3>
+            <p>Space time.</p>
+            <a href="#">View</a>
+          </article>
+        </div>
+      </section>-->
+
+
+
+
+
+
+      <section id="projects">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+
+    <article class="card">
+      <img src="image.png" alt="Project One image" class="project-img">
+      <h3>Project One</h3>
+      <p>Food allergy .</p>
+      <a href="https://github.com/AyaBASSA/allergy-app.git">View</a>
+    </article>
+
+    
+
+    <article class="card">
+      <img src="p3.png" alt="Project Three image" class="project-img">
+      <h3>Project Three</h3>
+      <p>Space time.</p>
+      <a href="https://github.com/AyaBASSA/space.git">View</a>
+    </article>
+    <article class="card">
+      <img src="todo.jpg" alt="Project Three image" class="project-img">
+      <h3>Project four</h3>
+      <p>Todo list.</p>
+      <a href="https://github.com/AyaBASSA/final.git">View</a>
+    </article>
+
+  </div>
+</section>
+
+
+
+
+
+
+      <!-- Contact -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullname">Full name</label>
+              <input type="text" id="fullname" name="fullname" required minlength="2" placeholder="Sarah Ahmed">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com">
+            </div>
+          </div>
+
+
+
+
+
+
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="url">Website (optional)</label>
+              <input type="url" id="url" placeholder="https://...">
+            </div>
+
+            <div class="form-group">
+
+
+              <label for="tel">Phone (Jordan)</label>
+              <input type="tel" id="tel" pattern="\+962[0-9]{9}" placeholder="+9627XXXXXXXX">
+            </div>
+          </div>
+
+
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <select id="topic" required>
+              <option value="">Select a topic</option>
+              <option value="project">Project</option>
+              <option value="job">Job Opportunity</option>
+              <option value="other">Other</option>
+            </select>
+
+          </div>
+
+
+
+
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" required placeholder="Tell me about your idea..."></textarea>
+          </div> 
+
+
+
+
+
+
+
+
+
+
+
+          <div class="form-group">
+
+
+            <label for="datetime">Preferred meeting time</label>
+            <input type="datetime-local" id="datetime" required>
+          </div>
+
+          <fieldset>
+            <legend>Services</legend>
+            <label><input type="radio" name="service" value="uiux" required> UI/UX Design</label>
+            <label><input type="radio" name="service" value="frontend"> Frontend</label>
+            <label><input type="radio" name="service" value="fullstack"> Full-Stack</label>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="file">Attachments (PDF/Images)</label>
+            <input type="file" id="file" accept=".pdf,.jpg,.png,.jpeg">
+          </div>
+
+
+
+
+
+
+
+
+             
+
+
+
+
+
+
+
+
+
+
+
+
+
+          <div class="form-group">
+
+
+            <label for="city">city </label>
+        <input id="message" required placeholder="Start Typing ..."></input>
+          </div>
+
+
+
+          <div class="form-row">
+            <button type="submit">Send</button>
+            <button type="reset" class="reset-btn">Reset</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  
+</body>
+</html>
